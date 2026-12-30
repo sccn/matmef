@@ -45,4 +45,6 @@ if isfield(metadata, 'time_series_metadata')
     end
 end
 
+EEG = eeg_checkset(EEG); % sets EEG.trials and EEG.xmax
+
 com = sprintf('EEG = pop_MEF3(''%s'');', fileName);
